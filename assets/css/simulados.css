@@ -1,0 +1,2126 @@
+/* =========================================================
+   AGHAMEON TOBERLOCK ESTUDOS
+   SIMULADOS
+   Compatível com global.css
+   ========================================================= */
+
+
+/* =========================================================
+   BASE
+   ========================================================= */
+
+.simulados-page {
+    width: 100%;
+    padding: 42px 0 90px;
+}
+
+.simulados-page *,
+.simulados-page *::before,
+.simulados-page *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.simulados-hero {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+
+    min-height: 420px;
+
+    gap: 40px;
+
+    margin-bottom: 70px;
+    padding: 58px;
+
+    overflow: hidden;
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--accent) 18%,
+        var(--stroke)
+    );
+
+    border-radius: 30px;
+
+    background:
+        radial-gradient(
+            circle at 15% 30%,
+            color-mix(in srgb, var(--accent) 22%, transparent),
+            transparent 42%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            color-mix(in srgb, var(--accent2) 14%, transparent),
+            transparent 42%
+        ),
+        var(--card);
+
+    box-shadow: var(--shadow);
+}
+
+
+/* brilho */
+
+.simulados-hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    right: -150px;
+    top: -160px;
+
+    border-radius: 50%;
+
+    background: color-mix(
+        in srgb,
+        var(--accent) 12%,
+        transparent
+    );
+
+    filter: blur(12px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+   ========================================================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--accent) 30%,
+        var(--stroke)
+    );
+
+    border-radius: 999px;
+
+    color: color-mix(
+        in srgb,
+        var(--accent) 70%,
+        var(--text)
+    );
+
+    background: color-mix(
+        in srgb,
+        var(--accent) 10%,
+        transparent
+    );
+
+    font-size: 12px;
+    font-weight: 850;
+
+    letter-spacing: .08em;
+}
+
+.hero-content h1 {
+    max-width: 700px;
+
+    margin: 18px 0 16px;
+
+    color: var(--text);
+
+    font-size: clamp(38px, 5vw, 66px);
+
+    line-height: 1.02;
+
+    letter-spacing: -.045em;
+}
+
+.hero-content h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        var(--accent),
+        var(--accent2)
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+.hero-content > p {
+    max-width: 620px;
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+   ========================================================= */
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 28px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    min-height: 46px;
+
+    padding: 0 20px;
+
+    border-radius: 13px;
+
+    font: inherit;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        transform .18s ease,
+        background .18s ease,
+        border-color .18s ease,
+        box-shadow .18s ease;
+}
+
+.hero-button:hover {
+    transform: translateY(-2px);
+}
+
+.hero-button.primary {
+    border: 0;
+
+    color: #fff;
+
+    background: linear-gradient(
+        135deg,
+        var(--accent),
+        var(--accent2)
+    );
+
+    box-shadow:
+        0 12px 28px color-mix(
+            in srgb,
+            var(--accent) 24%,
+            transparent
+        );
+}
+
+.hero-button.secondary {
+    border: 1px solid var(--stroke);
+
+    color: var(--text);
+
+    background: var(--card);
+}
+
+.hero-button.secondary:hover {
+    background: var(--card2);
+
+    border-color: var(--stroke2);
+}
+
+
+/* =========================================================
+   HERO VISUAL
+   ========================================================= */
+
+.hero-visual {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 300px;
+}
+
+.hero-trophy {
+    width: 190px;
+    height: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    font-size: 90px;
+
+    background:
+        radial-gradient(
+            circle,
+            color-mix(
+                in srgb,
+                var(--accent) 20%,
+                transparent
+            ),
+            color-mix(
+                in srgb,
+                var(--accent) 4%,
+                transparent
+            ) 65%,
+            transparent
+        );
+
+    box-shadow:
+        0 0 80px color-mix(
+            in srgb,
+            var(--accent) 16%,
+            transparent
+        );
+}
+
+
+/* =========================================================
+   FLOATING CARDS
+   ========================================================= */
+
+.floating-card {
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 13px 16px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 14px;
+
+    background: color-mix(
+        in srgb,
+        var(--bg2) 88%,
+        transparent
+    );
+
+    box-shadow: var(--shadow);
+
+    backdrop-filter: blur(12px);
+}
+
+.floating-card span {
+    font-size: 24px;
+}
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+.floating-card strong {
+    color: var(--text);
+
+    font-size: 13px;
+}
+
+.floating-card small {
+    margin-top: 3px;
+
+    color: var(--muted2);
+
+    font-size: 11px;
+}
+
+.card-one {
+    left: 0;
+    top: 25px;
+}
+
+.card-two {
+    right: 0;
+    bottom: 25px;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+   ========================================================= */
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: var(--accent);
+
+    font-size: 11px;
+    font-weight: 900;
+
+    letter-spacing: .13em;
+}
+
+.section-heading h2 {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: clamp(26px, 3vw, 36px);
+
+    letter-spacing: -.025em;
+}
+
+.section-heading p {
+    margin: 8px 0 0;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   MODOS
+   ========================================================= */
+
+.study-modes {
+    margin-bottom: 70px;
+}
+
+.modes-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.mode-card {
+    position: relative;
+
+    display: flex;
+
+    gap: 22px;
+
+    min-height: 300px;
+
+    padding: 28px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: var(--radius);
+
+    background: var(--card);
+
+    box-shadow:
+        0 10px 35px color-mix(
+            in srgb,
+            var(--bg) 18%,
+            transparent
+        );
+
+    transition:
+        transform .25s ease,
+        border-color .25s ease,
+        background .25s ease;
+}
+
+.mode-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--stroke2);
+
+    background: var(--card2);
+}
+
+
+/* =========================================================
+   ÍCONE DOS MODOS
+   ========================================================= */
+
+.mode-icon {
+    flex: 0 0 auto;
+
+    width: 62px;
+    height: 62px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+
+    font-size: 30px;
+
+    background: color-mix(
+        in srgb,
+        var(--accent) 12%,
+        transparent
+    );
+}
+
+.duel-mode {
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            color-mix(
+                in srgb,
+                var(--accent2) 13%,
+                transparent
+            ),
+            transparent 45%
+        ),
+        var(--card);
+}
+
+.duel-mode .mode-icon {
+    background: color-mix(
+        in srgb,
+        var(--accent2) 11%,
+        transparent
+    );
+}
+
+.duel-glow {
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -90px;
+    bottom: -100px;
+
+    border-radius: 50%;
+
+    background: color-mix(
+        in srgb,
+        var(--accent2) 12%,
+        transparent
+    );
+
+    filter: blur(30px);
+}
+
+
+/* =========================================================
+   MODE CONTENT
+   ========================================================= */
+
+.mode-content {
+    position: relative;
+    z-index: 2;
+
+    flex: 1;
+}
+
+.mode-label {
+    color: var(--muted2);
+
+    font-size: 10px;
+    font-weight: 900;
+
+    letter-spacing: .12em;
+}
+
+.mode-content h3 {
+    margin: 5px 0 8px;
+
+    color: var(--text);
+
+    font-size: 25px;
+}
+
+.mode-content > p {
+    margin: 0;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+}
+
+.mode-features {
+    display: grid;
+
+    gap: 7px;
+
+    margin-top: 18px;
+}
+
+.mode-features span {
+    color: var(--muted);
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   MODE BUTTON
+   ========================================================= */
+
+.mode-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+
+    margin-top: 22px;
+
+    padding: 12px 15px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 11px;
+
+    color: var(--text);
+
+    background: var(--card);
+
+    font: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.mode-button:hover {
+    background: var(--card2);
+
+    border-color: var(--stroke2);
+
+    transform: translateY(-1px);
+}
+
+.duel-button:hover {
+    border-color: color-mix(
+        in srgb,
+        var(--accent2) 40%,
+        var(--stroke)
+    );
+}
+
+
+/* =========================================================
+   ESTATÍSTICAS
+   ========================================================= */
+
+.quick-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 14px;
+
+    margin-bottom: 75px;
+}
+
+.quick-stat {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 18px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 15px;
+
+    background: var(--card);
+
+    transition: .2s ease;
+}
+
+.quick-stat:hover {
+    transform: translateY(-2px);
+
+    background: var(--card2);
+
+    border-color: var(--stroke2);
+}
+
+.quick-stat-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 auto;
+
+    border-radius: 12px;
+
+    background: color-mix(
+        in srgb,
+        var(--accent) 10%,
+        transparent
+    );
+
+    font-size: 20px;
+}
+
+.quick-stat strong,
+.quick-stat span {
+    display: block;
+}
+
+.quick-stat strong {
+    color: var(--text);
+
+    font-size: 18px;
+}
+
+.quick-stat span {
+    margin-top: 3px;
+
+    color: var(--muted2);
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   FILTROS
+   ========================================================= */
+
+.simulados-section {
+    scroll-margin-top: 40px;
+}
+
+.results-count {
+    color: var(--muted2);
+
+    font-size: 13px;
+}
+
+.filters-container {
+    margin-bottom: 25px;
+
+    padding: 20px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 17px;
+
+    background: var(--card);
+
+    box-shadow:
+        0 8px 30px color-mix(
+            in srgb,
+            var(--bg) 10%,
+            transparent
+        );
+}
+
+.search-box {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+
+    left: 16px;
+
+    color: var(--muted2);
+
+    pointer-events: none;
+}
+
+.search-box input {
+    width: 100%;
+
+    height: 48px;
+
+    padding: 0 45px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 12px;
+
+    outline: none;
+
+    color: var(--text);
+
+    background: color-mix(
+        in srgb,
+        var(--bg2) 65%,
+        transparent
+    );
+
+    font: inherit;
+
+    transition: .2s ease;
+}
+
+.search-box input:focus {
+    border-color: color-mix(
+        in srgb,
+        var(--accent) 50%,
+        var(--stroke)
+    );
+
+    box-shadow:
+        0 0 0 3px color-mix(
+            in srgb,
+            var(--accent) 10%,
+            transparent
+        );
+}
+
+.search-box input::placeholder {
+    color: var(--muted2);
+}
+
+.clear-search {
+    position: absolute;
+
+    right: 12px;
+
+    width: 30px;
+    height: 30px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    color: var(--muted);
+
+    background: transparent;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+.clear-search.visible {
+    opacity: 1;
+
+    pointer-events: auto;
+}
+
+.clear-search:hover {
+    color: var(--text);
+
+    background: var(--card2);
+}
+
+
+/* =========================================================
+   FILTER ROW
+   ========================================================= */
+
+.filter-row {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin-top: 14px;
+}
+
+.filter-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--muted2);
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.filter-group select {
+    width: 100%;
+
+    min-height: 44px;
+
+    padding: 0 13px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    color: var(--text);
+
+    background: var(--bg2);
+
+    font: inherit;
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.filter-group select:focus {
+    border-color: color-mix(
+        in srgb,
+        var(--accent) 45%,
+        var(--stroke)
+    );
+}
+
+
+/* =========================================================
+   ACTIVE FILTERS
+   ========================================================= */
+
+.active-filters {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 12px;
+}
+
+.filter-tag {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 6px 9px;
+
+    border-radius: 8px;
+
+    color: color-mix(
+        in srgb,
+        var(--accent) 65%,
+        var(--text)
+    );
+
+    background: color-mix(
+        in srgb,
+        var(--accent) 10%,
+        transparent
+    );
+
+    font-size: 11px;
+}
+
+.filter-tag button {
+    border: 0;
+
+    color: inherit;
+
+    background: transparent;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   GRID DE SIMULADOS
+   ========================================================= */
+
+.simulados-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.simulado-card {
+    overflow: hidden;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: var(--radius);
+
+    background: var(--card);
+
+    box-shadow:
+        0 10px 35px color-mix(
+            in srgb,
+            var(--bg) 10%,
+            transparent
+        );
+
+    transition:
+        transform .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+}
+
+.simulado-card:hover {
+    transform: translateY(-5px);
+
+    border-color: color-mix(
+        in srgb,
+        var(--accent) 35%,
+        var(--stroke)
+    );
+
+    background: var(--card2);
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+/* =========================================================
+   IMAGEM DO SIMULADO
+   ========================================================= */
+
+.simulado-image {
+    position: relative;
+
+    height: 190px;
+
+    overflow: hidden;
+
+    background: var(--bg2);
+}
+
+.simulado-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .5s ease;
+}
+
+.simulado-card:hover .simulado-image img {
+    transform: scale(1.05);
+}
+
+.simulado-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, .58),
+            transparent 60%
+        );
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   BADGES
+   ========================================================= */
+
+.free-badge {
+    position: absolute;
+
+    z-index: 2;
+
+    top: 12px;
+    left: 12px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 6px 9px;
+
+    border-radius: 8px;
+
+    color: #b7f7ce;
+
+    background: rgba(12, 78, 43, .88);
+
+    font-size: 10px;
+    font-weight: 900;
+}
+
+.subject-badge {
+    position: absolute;
+
+    z-index: 2;
+
+    right: 12px;
+    bottom: 12px;
+
+    padding: 6px 9px;
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    border-radius: 8px;
+
+    color: #fff;
+
+    background: rgba(0,0,0,.55);
+
+    backdrop-filter: blur(8px);
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   CARD CONTENT
+   ========================================================= */
+
+.simulado-content {
+    padding: 19px;
+}
+
+.simulado-content h3 {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 19px;
+
+    line-height: 1.3;
+}
+
+.simulado-description {
+    min-height: 42px;
+
+    margin: 8px 0 14px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   META
+   ========================================================= */
+
+.simulado-meta {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-bottom: 17px;
+}
+
+.simulado-meta span {
+    padding: 6px 8px;
+
+    border-radius: 7px;
+
+    color: var(--muted2);
+
+    background: var(--card2);
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   CARD FOOTER
+   ========================================================= */
+
+.simulado-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding-top: 14px;
+
+    border-top: 1px solid var(--stroke);
+}
+
+.simulado-xp {
+    color: var(--muted2);
+
+    font-size: 11px;
+}
+
+.simulado-xp strong {
+    color: var(--accent);
+}
+
+
+/* =========================================================
+   BOTÃO COMEÇAR
+   ========================================================= */
+
+.start-simulado {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    min-height: 38px;
+
+    padding: 0 12px;
+
+    border: 0;
+
+    border-radius: 9px;
+
+    color: #fff;
+
+    background: linear-gradient(
+        135deg,
+        var(--accent),
+        var(--accent2)
+    );
+
+    font: inherit;
+
+    font-size: 11px;
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.start-simulado:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 18px color-mix(
+            in srgb,
+            var(--accent) 22%,
+            transparent
+        );
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.empty-state {
+    padding: 70px 20px;
+
+    text-align: center;
+
+    border: 1px dashed var(--stroke);
+
+    border-radius: var(--radius);
+
+    background: var(--card);
+}
+
+.empty-icon {
+    font-size: 45px;
+}
+
+.empty-state h3 {
+    margin: 15px 0 7px;
+
+    color: var(--text);
+
+    font-size: 20px;
+}
+
+.empty-state p {
+    margin: 0;
+
+    color: var(--muted);
+}
+
+.reset-button {
+    margin-top: 18px;
+
+    padding: 10px 15px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 10px;
+
+    color: var(--text);
+
+    background: var(--card);
+
+    font: inherit;
+
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.reset-button:hover {
+    background: var(--card2);
+}
+
+
+/* =========================================================
+   1V1
+   ========================================================= */
+
+.duel-banner {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    overflow: hidden;
+
+    margin-top: 80px;
+
+    padding: 42px;
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--accent2) 20%,
+        var(--stroke)
+    );
+
+    border-radius: 25px;
+
+    background:
+        radial-gradient(
+            circle at 100% 50%,
+            color-mix(
+                in srgb,
+                var(--accent2) 14%,
+                transparent
+            ),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 0% 50%,
+            color-mix(
+                in srgb,
+                var(--accent) 14%,
+                transparent
+            ),
+            transparent 45%
+        ),
+        var(--card);
+}
+
+.duel-banner-decoration {
+    width: 100px;
+    height: 100px;
+
+    flex: 0 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 25px;
+
+    background: color-mix(
+        in srgb,
+        var(--accent2) 9%,
+        transparent
+    );
+
+    font-size: 50px;
+}
+
+.duel-banner-content {
+    position: relative;
+    z-index: 2;
+}
+
+.duel-banner-content h2 {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: clamp(24px, 3vw, 34px);
+}
+
+.duel-banner-content p {
+    max-width: 780px;
+
+    margin: 9px 0 17px;
+
+    color: var(--muted);
+
+    line-height: 1.65;
+}
+
+.duel-rules {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+.duel-rules span {
+    padding: 7px 10px;
+
+    border-radius: 8px;
+
+    color: var(--muted);
+
+    background: var(--card2);
+
+    font-size: 11px;
+}
+
+.duel-banner-button {
+    padding: 11px 15px;
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--accent2) 25%,
+        var(--stroke)
+    );
+
+    border-radius: 10px;
+
+    color: var(--text);
+
+    background: color-mix(
+        in srgb,
+        var(--accent2) 8%,
+        transparent
+    );
+
+    font: inherit;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.duel-banner-button:hover {
+    transform: translateY(-2px);
+
+    background: color-mix(
+        in srgb,
+        var(--accent2) 14%,
+        transparent
+    );
+}
+
+
+/* =========================================================
+   PREMIUM
+   ========================================================= */
+
+.premium-banner {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    margin-top: 22px;
+
+    padding: 35px;
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--accent) 20%,
+        var(--stroke)
+    );
+
+    border-radius: 23px;
+
+    background:
+        radial-gradient(
+            circle at 100% 50%,
+            color-mix(
+                in srgb,
+                var(--accent) 16%,
+                transparent
+            ),
+            transparent 40%
+        ),
+        var(--card);
+}
+
+.premium-content {
+    position: relative;
+    z-index: 2;
+}
+
+.premium-content h2 {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 27px;
+}
+
+.premium-content p {
+    max-width: 680px;
+
+    margin: 8px 0 18px;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+}
+
+.premium-button {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 9px;
+
+    min-height: 42px;
+
+    padding: 0 15px;
+
+    border: 0;
+
+    border-radius: 10px;
+
+    color: #fff;
+
+    background: linear-gradient(
+        135deg,
+        var(--accent),
+        var(--accent2)
+    );
+
+    font: inherit;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.premium-button:hover {
+    transform: translateY(-2px);
+}
+
+.premium-icon {
+    font-size: 70px;
+
+    opacity: .75;
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.modal-overlay {
+    position: fixed;
+
+    z-index: 9999;
+
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: color-mix(
+        in srgb,
+        var(--bg) 65%,
+        rgba(0,0,0,.55)
+    );
+
+    backdrop-filter: blur(10px);
+}
+
+.modal-overlay[hidden] {
+    display: none;
+}
+
+.modal {
+    position: relative;
+
+    width: min(100%, 520px);
+
+    max-height: calc(100vh - 40px);
+
+    overflow-y: auto;
+
+    padding: 32px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 25px;
+
+    color: var(--text);
+
+    background: var(--bg2);
+
+    box-shadow: var(--shadow);
+}
+
+.modal-close {
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 34px;
+    height: 34px;
+
+    border: 0;
+
+    border-radius: 9px;
+
+    color: var(--muted);
+
+    background: var(--card);
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: var(--text);
+
+    background: var(--card2);
+}
+
+.modal-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 17px;
+
+    background: color-mix(
+        in srgb,
+        var(--accent2) 10%,
+        transparent
+    );
+
+    font-size: 29px;
+}
+
+.modal h2 {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 30px;
+}
+
+.modal > p {
+    margin: 8px 0 24px;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   PREVIEW 1V1
+   ========================================================= */
+
+.duel-preview {
+    display: grid;
+
+    grid-template-columns:
+        1fr auto 1fr;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 17px;
+
+    background: var(--card);
+}
+
+.player-preview {
+    text-align: center;
+}
+
+.player-avatar {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 8px;
+
+    border-radius: 50%;
+
+    background: color-mix(
+        in srgb,
+        var(--accent) 12%,
+        transparent
+    );
+
+    font-size: 26px;
+}
+
+.player-avatar.opponent {
+    background: var(--card2);
+}
+
+.player-preview strong,
+.player-preview span {
+    display: block;
+}
+
+.player-preview strong {
+    color: var(--text);
+
+    font-size: 12px;
+}
+
+.player-preview span {
+    margin-top: 3px;
+
+    color: var(--muted2);
+
+    font-size: 10px;
+}
+
+.versus {
+    color: var(--accent2);
+
+    font-size: 13px;
+    font-weight: 1000;
+}
+
+
+/* =========================================================
+   DUEL INFO
+   ========================================================= */
+
+.duel-info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 8px;
+
+    margin-top: 14px;
+}
+
+.duel-info-grid div {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px;
+
+    border-radius: 9px;
+
+    background: var(--card);
+}
+
+.duel-info-grid span {
+    font-size: 15px;
+}
+
+.duel-info-grid strong {
+    color: var(--muted);
+
+    font-size: 10px;
+}
+
+.duel-status {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 18px;
+
+    color: var(--muted2);
+
+    font-size: 10px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #35d07f;
+
+    box-shadow:
+        0 0 10px rgba(53,208,127,.5);
+}
+
+
+/* =========================================================
+   MODAL BUTTONS
+   ========================================================= */
+
+.modal-primary-button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 20px;
+
+    min-height: 46px;
+
+    padding: 0 13px;
+
+    border: 0;
+
+    border-radius: 11px;
+
+    color: #fff;
+
+    background: linear-gradient(
+        135deg,
+        var(--accent2),
+        var(--accent)
+    );
+
+    font: inherit;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.modal-primary-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px color-mix(
+            in srgb,
+            var(--accent2) 18%,
+            transparent
+        );
+}
+
+.modal-secondary-button {
+    width: 100%;
+
+    margin-top: 8px;
+
+    min-height: 43px;
+
+    padding: 0 11px;
+
+    border: 1px solid var(--stroke);
+
+    border-radius: 11px;
+
+    color: var(--muted);
+
+    background: transparent;
+
+    font: inherit;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.modal-secondary-button:hover {
+    color: var(--text);
+
+    background: var(--card);
+}
+
+
+/* =========================================================
+   LIGHT MODE
+   Pequenos ajustes adicionais
+   ========================================================= */
+
+html[data-theme="light"] .simulado-image::after {
+    background:
+        linear-gradient(
+            to top,
+            rgba(10, 20, 40, .35),
+            transparent 60%
+        );
+}
+
+html[data-theme="light"] .hero-trophy {
+    box-shadow:
+        0 0 70px rgba(124,58,237,.13);
+}
+
+html[data-theme="light"] .floating-card {
+    box-shadow:
+        0 12px 35px rgba(10,20,40,.10);
+}
+
+html[data-theme="light"] .simulado-card:hover {
+    box-shadow:
+        0 18px 45px rgba(10,20,40,.12);
+}
+
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .simulados-hero {
+        padding: 45px;
+    }
+
+    .simulados-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .quick-stats {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .simulados-hero {
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+
+        padding: 35px;
+    }
+
+    .hero-visual {
+        min-height: 240px;
+    }
+
+    .modes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .simulados-page {
+        padding-top: 25px;
+    }
+
+    .simulados-hero {
+        padding: 25px;
+
+        border-radius: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-button {
+        width: 100%;
+    }
+
+    .hero-visual {
+        min-height: 190px;
+    }
+
+    .hero-trophy {
+        width: 140px;
+        height: 140px;
+
+        font-size: 65px;
+    }
+
+    .floating-card {
+        padding: 9px 11px;
+    }
+
+    .card-one {
+        left: -5px;
+        top: 10px;
+    }
+
+    .card-two {
+        right: -5px;
+        bottom: 10px;
+    }
+
+    .quick-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .simulados-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mode-card {
+        flex-direction: column;
+    }
+
+    .duel-banner {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 27px;
+    }
+
+    .duel-banner-decoration {
+        width: 70px;
+        height: 70px;
+
+        font-size: 35px;
+    }
+
+    .premium-banner {
+        padding: 27px;
+    }
+
+    .premium-icon {
+        display: none;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .modal {
+        padding: 25px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .simulado-footer {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .start-simulado {
+        width: 100%;
+    }
+
+    .duel-preview {
+        grid-template-columns: 1fr;
+    }
+
+    .versus {
+        margin: 2px 0;
+    }
+
+    .duel-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
+   ACESSIBILIDADE
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .simulados-page *,
+    .simulados-page *::before,
+    .simulados-page *::after {
+        scroll-behavior: auto !important;
+
+        transition: none !important;
+
+        animation: none !important;
+    }
+}
