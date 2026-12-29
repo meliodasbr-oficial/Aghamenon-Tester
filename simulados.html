@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simulados | Aghamenon</title>
+
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/header-footer.css">
+    <link rel="stylesheet" href="assets/css/simulados.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <div id="site-header"></div>
+
+
+    <!-- =====================================================
+         CONTEÚDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="simulados-page container">
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="simulados-hero">
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    <span>🎯</span>
+                    SIMULADOS GRATUITOS
+                </div>
+
+                <h1>
+                    Teste seus conhecimentos.
+                    <span>Evolua a cada tentativa.</span>
+                </h1>
+
+                <p>
+                    Escolha um simulado, responda às questões e descubra
+                    como está o seu desempenho.
+                </p>
+
+                <div class="hero-actions">
+
+                    <button
+                        class="hero-button primary"
+                        id="scrollSimulados">
+                        <span>📚</span>
+                        Explorar simulados
+                    </button>
+
+                    <button
+                        class="hero-button secondary"
+                        id="open1v1Hero">
+                        <span>⚔️</span>
+                        Jogar 1v1
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="floating-card card-one">
+                    <span>🎯</span>
+                    <div>
+                        <strong>20 questões</strong>
+                        <small>por simulado</small>
+                    </div>
+                </div>
+
+                <div class="hero-trophy">
+                    🏆
+                </div>
+
+                <div class="floating-card card-two">
+                    <span>⚡</span>
+                    <div>
+                        <strong>Ganhe XP</strong>
+                        <small>estudando</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             MODOS DE ESTUDO
+        ================================================== -->
+
+        <section class="study-modes">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">ESCOLHA COMO ESTUDAR</span>
+
+                    <h2>
+                        Encontre seu desafio
+                    </h2>
+
+                    <p>
+                        Estude sozinho ou desafie outro estudante.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="modes-grid">
+
+                <!-- SIMULADO -->
+                <article class="mode-card normal-mode">
+
+                    <div class="mode-icon">
+                        📚
+                    </div>
+
+                    <div class="mode-content">
+
+                        <span class="mode-label">
+                            INDIVIDUAL
+                        </span>
+
+                        <h3>
+                            Simulados
+                        </h3>
+
+                        <p>
+                            Resolva simulados preparados para testar
+                            seus conhecimentos e acompanhar sua evolução.
+                        </p>
+
+                        <div class="mode-features">
+
+                            <span>
+                                ✓ Questões de alternativas
+                            </span>
+
+                            <span>
+                                ✓ Resultado no final
+                            </span>
+
+                            <span>
+                                ✓ Ganhe XP
+                            </span>
+
+                        </div>
+
+                        <button
+                            class="mode-button"
+                            id="modeSimulados">
+                            Ver simulados
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 1V1 -->
+                <article class="mode-card duel-mode">
+
+                    <div class="duel-glow"></div>
+
+                    <div class="mode-icon">
+                        ⚔️
+                    </div>
+
+                    <div class="mode-content">
+
+                        <span class="mode-label">
+                            MULTIJOGADOR
+                        </span>
+
+                        <h3>
+                            Duelo 1v1
+                        </h3>
+
+                        <p>
+                            Enfrente outro estudante e responda às mesmas
+                            perguntas dentro do mesmo tempo.
+                        </p>
+
+                        <div class="mode-features">
+
+                            <span>
+                                ⚡ Mesmo cronômetro
+                            </span>
+
+                            <span>
+                                🎯 Mesmas perguntas
+                            </span>
+
+                            <span>
+                                🏆 Resultado entre jogadores
+                            </span>
+
+                        </div>
+
+                        <button
+                            class="mode-button duel-button"
+                            id="open1v1">
+                            Entrar no 1v1
+                            <span>⚔</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             ESTATÍSTICAS
+        ================================================== -->
+
+        <section class="quick-stats">
+
+            <div class="quick-stat">
+
+                <div class="quick-stat-icon">
+                    📝
+                </div>
+
+                <div>
+                    <strong id="totalSimulados">
+                        12
+                    </strong>
+
+                    <span>
+                        Simulados disponíveis
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="quick-stat">
+
+                <div class="quick-stat-icon">
+                    🎯
+                </div>
+
+                <div>
+                    <strong id="totalQuestoes">
+                        240
+                    </strong>
+
+                    <span>
+                        Questões
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="quick-stat">
+
+                <div class="quick-stat-icon">
+                    🏆
+                </div>
+
+                <div>
+                    <strong>
+                        +XP
+                    </strong>
+
+                    <span>
+                        Recompensas por desempenho
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="quick-stat">
+
+                <div class="quick-stat-icon">
+                    🟢
+                </div>
+
+                <div>
+                    <strong>
+                        100%
+                    </strong>
+
+                    <span>
+                        Gratuitos
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LISTA DE SIMULADOS
+        ================================================== -->
+
+        <section
+            class="simulados-section"
+            id="simuladosSection">
+
+            <div class="section-heading simulados-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        BIBLIOTECA
+                    </span>
+
+                    <h2>
+                        Simulados gratuitos
+                    </h2>
+
+                    <p>
+                        Escolha uma matéria e comece a estudar.
+                    </p>
+
+                </div>
+
+                <span
+                    class="results-count"
+                    id="resultsCount">
+                    12 simulados
+                </span>
+
+            </div>
+
+
+            <!-- =============================================
+                 PESQUISA E FILTROS
+            ============================================== -->
+
+            <div class="filters-container">
+
+                <div class="search-box">
+
+                    <span class="search-icon">
+                        🔎
+                    </span>
+
+                    <input
+                        type="search"
+                        id="searchSimulados"
+                        placeholder="Pesquisar simulados..."
+                        autocomplete="off">
+
+                    <button
+                        class="clear-search"
+                        id="clearSearch"
+                        aria-label="Limpar pesquisa">
+                        ×
+                    </button>
+
+                </div>
+
+
+                <div class="filter-row">
+
+                    <div class="filter-group">
+
+                        <label for="subjectFilter">
+                            Matéria
+                        </label>
+
+                        <select id="subjectFilter">
+
+                            <option value="all">
+                                Todas as matérias
+                            </option>
+
+                            <option value="matematica">
+                                Matemática
+                            </option>
+
+                            <option value="portugues">
+                                Português
+                            </option>
+
+                            <option value="historia">
+                                História
+                            </option>
+
+                            <option value="geografia">
+                                Geografia
+                            </option>
+
+                            <option value="fisica">
+                                Física
+                            </option>
+
+                            <option value="quimica">
+                                Química
+                            </option>
+
+                            <option value="biologia">
+                                Biologia
+                            </option>
+
+                            <option value="ingles">
+                                Inglês
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label for="levelFilter">
+                            Nível
+                        </label>
+
+                        <select id="levelFilter">
+
+                            <option value="all">
+                                Todos os níveis
+                            </option>
+
+                            <option value="fundamental">
+                                Fundamental
+                            </option>
+
+                            <option value="medio">
+                                Ensino Médio
+                            </option>
+
+                            <option value="enem">
+                                ENEM
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label for="questionFilter">
+                            Questões
+                        </label>
+
+                        <select id="questionFilter">
+
+                            <option value="all">
+                                Qualquer quantidade
+                            </option>
+
+                            <option value="10">
+                                10 questões
+                            </option>
+
+                            <option value="15">
+                                15 questões
+                            </option>
+
+                            <option value="20">
+                                20 questões
+                            </option>
+
+                            <option value="30">
+                                30 questões
+                            </option>
+
+                            <option value="40">
+                                40+ questões
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="active-filters" id="activeFilters"></div>
+
+            </div>
+
+
+            <!-- =============================================
+                 GRID
+            ============================================== -->
+
+            <div
+                class="simulados-grid"
+                id="simuladosGrid">
+
+                <!--
+                    Os cards são gerados pelo simulados.js.
+                    Futuramente esses dados virão da API Django.
+                -->
+
+            </div>
+
+
+            <!-- =============================================
+                 ESTADO VAZIO
+            ============================================== -->
+
+            <div
+                class="empty-state"
+                id="emptyState"
+                hidden>
+
+                <div class="empty-icon">
+                    🔎
+                </div>
+
+                <h3>
+                    Nenhum simulado encontrado
+                </h3>
+
+                <p>
+                    Tente pesquisar outro termo ou alterar os filtros.
+                </p>
+
+                <button
+                    class="reset-button"
+                    id="resetFilters">
+                    Limpar filtros
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA 1V1
+        ================================================== -->
+
+        <section class="duel-banner">
+
+            <div class="duel-banner-decoration">
+                ⚔️
+            </div>
+
+            <div class="duel-banner-content">
+
+                <span class="eyebrow">
+                    EM BREVE
+                </span>
+
+                <h2>
+                    Você consegue vencer outro estudante?
+                </h2>
+
+                <p>
+                    No 1v1, os dois jogadores recebem as mesmas perguntas,
+                    possuem o mesmo tempo e competem pelo melhor resultado.
+                </p>
+
+                <div class="duel-rules">
+
+                    <span>
+                        👥 2 jogadores
+                    </span>
+
+                    <span>
+                        🎯 Mesmas questões
+                    </span>
+
+                    <span>
+                        ⏱️ Mesmo tempo
+                    </span>
+
+                    <span>
+                        🏆 Pontuação
+                    </span>
+
+                </div>
+
+                <button
+                    class="duel-banner-button"
+                    id="open1v1Banner">
+                    ⚔️ Conhecer o 1v1
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             PREMIUM
+        ================================================== -->
+
+        <section class="premium-banner">
+
+            <div class="premium-content">
+
+                <span class="eyebrow">
+                    AGHAMENON PREMIUM
+                </span>
+
+                <h2>
+                    Quer desafios ainda maiores?
+                </h2>
+
+                <p>
+                    Os simulados Premium possuem conteúdos exclusivos
+                    e desafios preparados para quem quer ir além.
+                </p>
+
+                <button
+                    class="premium-button"
+                    id="openPremium">
+                    💎 Ver simulados Premium
+                    <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="premium-icon">
+                💎
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         MODAL 1V1
+    ====================================================== -->
+
+    <div
+        class="modal-overlay"
+        id="duelModal"
+        hidden>
+
+        <div
+            class="modal duel-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="duelModalTitle">
+
+            <button
+                class="modal-close"
+                id="closeDuelModal"
+                aria-label="Fechar">
+                ×
+            </button>
+
+
+            <div class="modal-icon">
+                ⚔️
+            </div>
+
+            <span class="eyebrow">
+                MODO MULTIJOGADOR
+            </span>
+
+            <h2 id="duelModalTitle">
+                Duelo 1v1
+            </h2>
+
+            <p>
+                Enfrente outro estudante em uma disputa de conhecimento.
+            </p>
+
+
+            <div class="duel-preview">
+
+                <div class="player-preview">
+
+                    <div class="player-avatar">
+                        👤
+                    </div>
+
+                    <strong>
+                        Você
+                    </strong>
+
+                    <span>
+                        Jogador 1
+                    </span>
+
+                </div>
+
+
+                <div class="versus">
+                    VS
+                </div>
+
+
+                <div class="player-preview">
+
+                    <div class="player-avatar opponent">
+                        ❔
+                    </div>
+
+                    <strong>
+                        Aguardando
+                    </strong>
+
+                    <span>
+                        Jogador 2
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="duel-info-grid">
+
+                <div>
+                    <span>🎯</span>
+                    <strong>Mesmas questões</strong>
+                </div>
+
+                <div>
+                    <span>⏱️</span>
+                    <strong>Mesmo tempo</strong>
+                </div>
+
+                <div>
+                    <span>🏆</span>
+                    <strong>Ranking</strong>
+                </div>
+
+                <div>
+                    <span>⚡</span>
+                    <strong>XP</strong>
+                </div>
+
+            </div>
+
+
+            <div class="duel-status">
+                <span class="status-dot"></span>
+
+                Sistema 1v1 será conectado ao servidor
+            </div>
+
+
+            <button
+                class="modal-primary-button"
+                id="findOpponent">
+                Procurar adversário
+                <span>⚔️</span>
+            </button>
+
+
+            <button
+                class="modal-secondary-button"
+                id="closeDuelModalBottom">
+                Voltar
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FOOTER / SCRIPTS
+    ====================================================== -->
+
+    <script src="assets/js/header-footer.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/simulados.js"></script>
+
+</body>
+
+</html>

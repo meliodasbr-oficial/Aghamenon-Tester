@@ -1,0 +1,2097 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Dashboard de evolução e desempenho do aluno Aghamenon."
+  >
+
+  <title>Dashboard | Aghamenon</title>
+
+  <!-- CSS GLOBAL -->
+  <link
+    rel="stylesheet"
+    href="assets/css/global.css"
+  >
+
+  <!-- HEADER / FOOTER -->
+  <link
+    rel="stylesheet"
+    href="assets/css/header-footer.css"
+  >
+
+  <!-- DASHBOARD -->
+  <link
+    rel="stylesheet"
+    href="assets/css/home-ic.css"
+  >
+
+</head>
+
+
+<body>
+
+  <!-- HEADER -->
+  <div id="site-header"></div>
+
+
+  <main class="dashboard container">
+
+
+    <!-- =====================================================
+         HEADER DO DASHBOARD
+    ====================================================== -->
+
+    <section class="dashboard-header">
+
+      <div class="welcome">
+
+        <span class="eyebrow">
+          CENTRAL DE EVOLUÇÃO
+        </span>
+
+        <h1>
+          Olá,
+          <span id="userName">Usuário</span>
+          👋
+        </h1>
+
+        <p class="muted">
+          Veja seu progresso, desempenho e próximos objetivos.
+        </p>
+
+      </div>
+
+
+      <div class="dashboard-actions">
+
+        <label class="search-box">
+
+          <span class="search-icon">
+            ⌕
+          </span>
+
+          <input 
+            id="globalSearch" 
+            type="search" 
+            placeholder="Buscar conteúdo..." 
+            autocomplete="off" 
+            autocorrect="off" 
+            autocapitalize="off" 
+            spellcheck="false"
+            data-1p-ignore
+            data-lpignore="true"
+          >
+
+          <kbd>
+            /
+          </kbd>
+
+        </label>
+
+
+        <button
+          class="icon-button"
+          id="notificationButton"
+          aria-label="Notificações"
+        >
+
+          🔔
+
+          <span class="notification-dot"></span>
+
+        </button>
+
+
+        <button
+          class="profile-mini"
+          id="profileButton"
+          aria-label="Abrir perfil"
+        >
+
+          <span>
+            U
+          </span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         RESUMO PRINCIPAL
+    ====================================================== -->
+
+    <section class="overview-grid">
+
+
+      <!-- XP -->
+
+      <article class="stat-card">
+
+        <div class="stat-icon purple">
+          ⚡
+        </div>
+
+        <div class="stat-content">
+
+          <span class="stat-label">
+            XP acumulado
+          </span>
+
+          <strong>
+            8.640
+          </strong>
+
+          <small class="positive">
+            ↑ 12,4% este mês
+          </small>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- NÍVEL -->
+
+      <article class="stat-card">
+
+        <div class="stat-icon cyan">
+          🏆
+        </div>
+
+        <div class="stat-content">
+
+          <span class="stat-label">
+            Nível atual
+          </span>
+
+          <strong>
+            5
+          </strong>
+
+          <small>
+            400 XP para o nível 6
+          </small>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- STREAK -->
+
+      <article class="stat-card">
+
+        <div class="stat-icon orange">
+          🔥
+        </div>
+
+        <div class="stat-content">
+
+          <span class="stat-label">
+            Sequência atual
+          </span>
+
+          <strong>
+            5 dias
+          </strong>
+
+          <small class="positive">
+            Melhor sequência: 12 dias
+          </small>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- TEMPO -->
+
+      <article class="stat-card">
+
+        <div class="stat-icon green">
+          ⏱
+        </div>
+
+        <div class="stat-content">
+
+          <span class="stat-label">
+            Tempo estudado
+          </span>
+
+          <strong>
+            12h 40m
+          </strong>
+
+          <small class="positive">
+            ↑ 2h esta semana
+          </small>
+
+        </div>
+
+      </article>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         PROGRESSO DO NÍVEL
+    ====================================================== -->
+
+    <section class="card level-card">
+
+      <div class="level-main">
+
+
+        <div class="level-heading">
+
+          <div>
+
+            <span class="section-label">
+              PROGRESSO
+            </span>
+
+            <h2>
+              Nível 5
+              <span class="level-status">
+                Avançando
+              </span>
+            </h2>
+
+          </div>
+
+
+          <strong>
+            600 / 1000 XP
+          </strong>
+
+        </div>
+
+
+        <div class="level-progress">
+
+          <span
+            style="width:60%"
+          ></span>
+
+        </div>
+
+
+        <div class="level-footer">
+
+          <span>
+            600 XP conquistados
+          </span>
+
+          <span>
+            400 XP restantes
+          </span>
+
+        </div>
+
+
+      </div>
+
+
+      <div class="next-level">
+
+        <span class="section-label">
+          PRÓXIMA CONQUISTA
+        </span>
+
+        <div class="next-level-number">
+          6
+        </div>
+
+        <p>
+          Continue estudando para desbloquear
+          novas recompensas e conquistas.
+        </p>
+
+        <button
+          class="btn btn-secondary"
+        >
+          Ver recompensas
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONTINUE ESTUDANDO
+    ====================================================== -->
+
+    <section class="continue-section">
+
+      <div class="section-heading">
+
+        <div>
+
+          <span class="section-label">
+            CONTINUE DE ONDE PAROU
+          </span>
+
+          <h2>
+            Continue estudando
+          </h2>
+
+        </div>
+
+        <a
+          href="#"
+          class="text-link"
+        >
+          Ver biblioteca →
+        </a>
+
+      </div>
+
+
+      <div class="continue-grid">
+
+
+        <article class="study-card featured-study">
+
+          <div class="study-cover mathematics">
+
+            <span>
+              MATEMÁTICA
+            </span>
+
+            <strong>
+              Equações
+            </strong>
+
+            <div class="study-symbol">
+              ∑
+            </div>
+
+          </div>
+
+
+          <div class="study-body">
+
+            <div class="study-meta">
+
+              <span>
+                62% concluído
+              </span>
+
+              <span>
+                24 min
+              </span>
+
+            </div>
+
+
+            <div class="mini-progress">
+
+              <span
+                style="width:62%"
+              ></span>
+
+            </div>
+
+
+            <p>
+              Você parou em Equações do 2º grau.
+            </p>
+
+
+            <button class="btn btn--primary">
+              Continuar estudando
+            </button>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="study-card">
+
+          <div class="study-small-icon">
+            📚
+          </div>
+
+          <div class="study-small-content">
+
+            <span class="study-category">
+              PORTUGUÊS
+            </span>
+
+            <h3>
+              Interpretação de texto
+            </h3>
+
+            <p>
+              8 questões restantes
+            </p>
+
+            <button class="outline-button">
+              Continuar →
+            </button>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="study-card">
+
+          <div class="study-small-icon green-icon">
+            ⚗
+          </div>
+
+          <div class="study-small-content">
+
+            <span class="study-category">
+              QUÍMICA
+            </span>
+
+            <h3>
+              Ligações químicas
+            </h3>
+
+            <p>
+              Próximo conteúdo recomendado
+            </p>
+
+            <button class="outline-button">
+              Começar →
+            </button>
+
+          </div>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         ANÁLISE DE DESEMPENHO
+    ====================================================== -->
+
+    <section class="analytics-grid">
+
+
+      <!-- GRÁFICO -->
+
+      <article class="card evolution-card">
+
+        <div class="card-heading">
+
+          <div>
+
+            <span class="section-label">
+              EVOLUÇÃO
+            </span>
+
+            <h2>
+              Seu desempenho
+            </h2>
+
+            <p class="card-description">
+              Evolução da sua taxa de acerto.
+            </p>
+
+          </div>
+
+
+          <select
+            id="periodSelect"
+            class="period-select"
+          >
+
+            <option value="7">
+              Últimos 7 dias
+            </option>
+
+            <option value="30">
+              Últimos 30 dias
+            </option>
+
+            <option value="90">
+              Últimos 3 meses
+            </option>
+
+          </select>
+
+        </div>
+
+
+
+        <div class="chart-container">
+
+
+          <div class="chart-y">
+
+            <span>
+              100%
+            </span>
+
+            <span>
+              75%
+            </span>
+
+            <span>
+              50%
+            </span>
+
+            <span>
+              25%
+            </span>
+
+            <span>
+              0%
+            </span>
+
+          </div>
+
+
+          <div class="chart-area">
+
+            <div class="chart-grid-line line-100"></div>
+            <div class="chart-grid-line line-75"></div>
+            <div class="chart-grid-line line-50"></div>
+            <div class="chart-grid-line line-25"></div>
+            <div class="chart-grid-line line-0"></div>
+
+
+            <svg
+              class="chart-svg"
+              viewBox="0 0 700 240"
+              preserveAspectRatio="none"
+            >
+
+              <defs>
+
+                <linearGradient
+                  id="performanceGradient"
+                  x1="0"
+                  y1="0"
+                  x2="0"
+                  y2="1"
+                >
+
+                  <stop
+                    offset="0%"
+                    stop-color="#7c3aed"
+                    stop-opacity=".32"
+                  />
+
+                  <stop
+                    offset="100%"
+                    stop-color="#7c3aed"
+                    stop-opacity="0"
+                  />
+
+                </linearGradient>
+
+              </defs>
+
+
+              <path
+                class="chart-fill"
+                d="
+                  M0 180
+                  C70 175 90 150 140 158
+                  C200 168 225 125 280 137
+                  C340 150 360 103 410 118
+                  C470 132 500 82 550 96
+                  C610 112 650 58 700 68
+                  L700 240
+                  L0 240
+                  Z
+                "
+              ></path>
+
+
+              <path
+                class="chart-line"
+                d="
+                  M0 180
+                  C70 175 90 150 140 158
+                  C200 168 225 125 280 137
+                  C340 150 360 103 410 118
+                  C470 132 500 82 550 96
+                  C610 112 650 58 700 68
+                "
+              ></path>
+
+
+            </svg>
+
+
+            <div class="chart-days">
+
+              <span>Seg</span>
+              <span>Ter</span>
+              <span>Qua</span>
+              <span>Qui</span>
+              <span>Sex</span>
+              <span>Sáb</span>
+              <span>Dom</span>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+
+
+        <div class="chart-summary">
+
+          <div>
+
+            <span>
+              Média atual
+            </span>
+
+            <strong>
+              74%
+            </strong>
+
+          </div>
+
+
+          <div>
+
+            <span>
+              Período anterior
+            </span>
+
+            <strong>
+              68%
+            </strong>
+
+          </div>
+
+
+          <div>
+
+            <span>
+              Evolução
+            </span>
+
+            <strong class="positive">
+              +6%
+            </strong>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- RESUMO -->
+
+      <article class="card performance-card">
+
+        <div class="card-heading">
+
+          <div>
+
+            <span class="section-label">
+              RESUMO
+            </span>
+
+            <h2>
+              Estatísticas
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <div class="performance-score">
+
+          <div class="score-circle">
+
+            <span>
+              74%
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Bom progresso
+            </strong>
+
+            <p>
+              Sua taxa média de acerto está
+              aumentando.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="stats-list">
+
+
+          <div>
+
+            <span>
+              Questões respondidas
+            </span>
+
+            <strong>
+              428
+            </strong>
+
+          </div>
+
+
+          <div>
+
+            <span>
+              Questões corretas
+            </span>
+
+            <strong>
+              317
+            </strong>
+
+          </div>
+
+
+          <div>
+
+            <span>
+              Simulados concluídos
+            </span>
+
+            <strong>
+              18
+            </strong>
+
+          </div>
+
+
+          <div>
+
+            <span>
+              Tempo médio
+            </span>
+
+            <strong>
+              18 min
+            </strong>
+
+          </div>
+
+
+          <div>
+
+            <span>
+              Maior pontuação
+            </span>
+
+            <strong>
+              920 XP
+            </strong>
+
+          </div>
+
+
+        </div>
+
+      </article>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         MATÉRIAS
+    ====================================================== -->
+
+    <section class="card subjects-card">
+
+
+      <div class="card-heading">
+
+        <div>
+
+          <span class="section-label">
+            DESEMPENHO ACADÊMICO
+          </span>
+
+          <h2>
+            Desempenho por matéria
+          </h2>
+
+          <p class="card-description">
+            Identifique seus pontos fortes e os conteúdos
+            que precisam de mais atenção.
+          </p>
+
+        </div>
+
+
+        <a
+          href="#"
+          class="text-link"
+        >
+          Ver análise completa →
+        </a>
+
+      </div>
+
+
+
+      <div class="subjects-grid">
+
+
+        <!-- MATEMÁTICA -->
+
+        <div class="subject-row">
+
+          <div class="subject-icon math">
+            ∑
+          </div>
+
+
+          <div class="subject-info">
+
+            <div class="subject-title">
+
+              <strong>
+                Matemática
+              </strong>
+
+              <span>
+                78%
+              </span>
+
+            </div>
+
+
+            <div class="subject-progress">
+
+              <span
+                style="width:78%"
+              ></span>
+
+            </div>
+
+
+            <small>
+              94 questões • 73 corretas
+            </small>
+
+          </div>
+
+
+          <span class="trend up">
+            ↑ 12%
+          </span>
+
+        </div>
+
+
+
+        <!-- PORTUGUÊS -->
+
+        <div class="subject-row">
+
+          <div class="subject-icon portuguese">
+            A
+          </div>
+
+
+          <div class="subject-info">
+
+            <div class="subject-title">
+
+              <strong>
+                Português
+              </strong>
+
+              <span>
+                64%
+              </span>
+
+            </div>
+
+
+            <div class="subject-progress">
+
+              <span
+                style="width:64%"
+              ></span>
+
+            </div>
+
+
+            <small>
+              76 questões • 49 corretas
+            </small>
+
+          </div>
+
+
+          <span class="trend up">
+            ↑ 5%
+          </span>
+
+        </div>
+
+
+
+        <!-- HISTÓRIA -->
+
+        <div class="subject-row">
+
+          <div class="subject-icon history">
+            H
+          </div>
+
+
+          <div class="subject-info">
+
+            <div class="subject-title">
+
+              <strong>
+                História
+              </strong>
+
+              <span>
+                71%
+              </span>
+
+            </div>
+
+
+            <div class="subject-progress">
+
+              <span
+                style="width:71%"
+              ></span>
+
+            </div>
+
+
+            <small>
+              61 questões • 43 corretas
+            </small>
+
+          </div>
+
+
+          <span class="trend up">
+            ↑ 8%
+          </span>
+
+        </div>
+
+
+
+        <!-- FÍSICA -->
+
+        <div class="subject-row">
+
+          <div class="subject-icon physics">
+            Φ
+          </div>
+
+
+          <div class="subject-info">
+
+            <div class="subject-title">
+
+              <strong>
+                Física
+              </strong>
+
+              <span>
+                52%
+              </span>
+
+            </div>
+
+
+            <div class="subject-progress">
+
+              <span
+                style="width:52%"
+              ></span>
+
+            </div>
+
+
+            <small>
+              48 questões • 25 corretas
+            </small>
+
+          </div>
+
+
+          <span class="trend down">
+            ↓ 3%
+          </span>
+
+        </div>
+
+
+
+        <!-- QUÍMICA -->
+
+        <div class="subject-row">
+
+          <div class="subject-icon chemistry">
+            ⚗
+          </div>
+
+
+          <div class="subject-info">
+
+            <div class="subject-title">
+
+              <strong>
+                Química
+              </strong>
+
+              <span>
+                81%
+              </span>
+
+            </div>
+
+
+            <div class="subject-progress">
+
+              <span
+                style="width:81%"
+              ></span>
+
+            </div>
+
+
+            <small>
+              55 questões • 45 corretas
+            </small>
+
+          </div>
+
+
+          <span class="trend up">
+            ↑ 15%
+          </span>
+
+        </div>
+
+
+
+        <!-- BIOLOGIA -->
+
+        <div class="subject-row">
+
+          <div class="subject-icon biology">
+            B
+          </div>
+
+
+          <div class="subject-info">
+
+            <div class="subject-title">
+
+              <strong>
+                Biologia
+              </strong>
+
+              <span>
+                69%
+              </span>
+
+            </div>
+
+
+            <div class="subject-progress">
+
+              <span
+                style="width:69%"
+              ></span>
+
+            </div>
+
+
+            <small>
+              42 questões • 29 corretas
+            </small>
+
+          </div>
+
+
+          <span class="trend up">
+            ↑ 4%
+          </span>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         PONTOS FORTES / ATENÇÃO
+    ====================================================== -->
+
+    <section class="insights-grid">
+
+
+      <article class="card insight-card">
+
+        <div class="insight-icon success">
+          ↑
+        </div>
+
+        <div>
+
+          <span class="section-label">
+            PONTO FORTE
+          </span>
+
+          <h3>
+            Química
+          </h3>
+
+          <p>
+            Seu desempenho aumentou
+            <strong>15%</strong> neste período.
+          </p>
+
+          <a href="#">
+            Continuar praticando →
+          </a>
+
+        </div>
+
+      </article>
+
+
+
+      <article class="card insight-card">
+
+        <div class="insight-icon warning">
+          !
+        </div>
+
+        <div>
+
+          <span class="section-label">
+            PONTO DE ATENÇÃO
+          </span>
+
+          <h3>
+            Física
+          </h3>
+
+          <p>
+            Sua taxa de acerto caiu
+            <strong>3%</strong> recentemente.
+          </p>
+
+          <a href="#">
+            Revisar conteúdos →
+          </a>
+
+        </div>
+
+      </article>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         MISSÕES + IA
+    ====================================================== -->
+
+    <section class="lower-grid">
+
+
+      <!-- MISSÕES -->
+
+      <article class="card missions-card">
+
+        <div class="card-heading">
+
+          <div>
+
+            <span class="section-label">
+              OBJETIVOS DE HOJE
+            </span>
+
+            <h2>
+              Missões
+            </h2>
+
+          </div>
+
+
+          <span class="mission-count">
+            2 / 4
+          </span>
+
+        </div>
+
+
+        <div class="mission-total-progress">
+
+          <span
+            style="width:50%"
+          ></span>
+
+        </div>
+
+
+
+        <div class="mission-row">
+
+          <div class="mission-check completed">
+            ✓
+          </div>
+
+          <div class="mission-content">
+
+            <strong>
+              Resolver 20 questões
+            </strong>
+
+            <small>
+              16 / 20 concluídas
+            </small>
+
+          </div>
+
+          <span>
+            +100 XP
+          </span>
+
+        </div>
+
+
+
+        <div class="mission-row">
+
+          <div class="mission-check completed">
+            ✓
+          </div>
+
+          <div class="mission-content">
+
+            <strong>
+              Completar um simulado
+            </strong>
+
+            <small>
+              Concluído
+            </small>
+
+          </div>
+
+          <span>
+            +150 XP
+          </span>
+
+        </div>
+
+
+
+        <div class="mission-row">
+
+          <div class="mission-check">
+            3
+          </div>
+
+          <div class="mission-content">
+
+            <strong>
+              Estudar Matemática
+            </strong>
+
+            <small>
+              20 minutos restantes
+            </small>
+
+          </div>
+
+          <span>
+            +80 XP
+          </span>
+
+        </div>
+
+
+
+        <div class="mission-row">
+
+          <div class="mission-check">
+            4
+          </div>
+
+          <div class="mission-content">
+
+            <strong>
+              Fazer uma revisão
+            </strong>
+
+            <small>
+              Ainda não iniciado
+            </small>
+
+          </div>
+
+          <span>
+            +60 XP
+          </span>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- IA -->
+
+      <article class="card ai-card">
+
+        <div class="ai-header">
+
+          <div class="ai-icon">
+            ✦
+          </div>
+
+          <div>
+
+            <span class="section-label">
+              ASSISTENTE IA
+            </span>
+
+            <h2>
+              Seu próximo passo
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <div class="ai-message">
+
+          <p>
+            Analisei seu desempenho recente.
+            O conteúdo que mais merece sua atenção
+            agora é:
+          </p>
+
+
+          <div class="ai-recommendation">
+
+            <div class="ai-recommendation-icon">
+              ∑
+            </div>
+
+            <div>
+
+              <strong>
+                Equações
+              </strong>
+
+              <span>
+                Matemática
+              </span>
+
+            </div>
+
+
+            <div class="ai-percent">
+              62%
+            </div>
+
+          </div>
+
+
+          <div class="ai-reason">
+
+            <span>
+              💡
+            </span>
+
+            <p>
+              Sua taxa de acerto está 12 pontos
+              abaixo da sua média nessa categoria.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <button
+          class="btn btn--primary btn-full"
+        >
+          Estudar Equações
+        </button>
+
+      </article>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         ATIVIDADE + CALENDÁRIO
+    ====================================================== -->
+
+    <section class="activity-grid">
+
+
+      <!-- ATIVIDADE -->
+
+      <article class="card activity-card">
+
+        <div class="card-heading">
+
+          <div>
+
+            <span class="section-label">
+              HISTÓRICO
+            </span>
+
+            <h2>
+              Atividade recente
+            </h2>
+
+          </div>
+
+
+          <a href="#" class="text-link">
+            Ver tudo →
+          </a>
+
+        </div>
+
+
+
+        <div class="activity-list">
+
+
+          <div class="activity-row">
+
+            <div class="activity-icon">
+              🧠
+            </div>
+
+            <div class="activity-content">
+
+              <strong>
+                Simulado de Matemática
+              </strong>
+
+              <small>
+                18/20 acertos • há 25 min
+              </small>
+
+            </div>
+
+            <span class="activity-xp">
+              +120 XP
+            </span>
+
+          </div>
+
+
+
+          <div class="activity-row">
+
+            <div class="activity-icon">
+              📚
+            </div>
+
+            <div class="activity-content">
+
+              <strong>
+                Revisão de Português
+              </strong>
+
+              <small>
+                32 minutos estudados • hoje
+              </small>
+
+            </div>
+
+            <span class="activity-xp">
+              +80 XP
+            </span>
+
+          </div>
+
+
+
+          <div class="activity-row">
+
+            <div class="activity-icon">
+              🎯
+            </div>
+
+            <div class="activity-content">
+
+              <strong>
+                Missão concluída
+              </strong>
+
+              <small>
+                Resolver 20 questões • hoje
+              </small>
+
+            </div>
+
+            <span class="activity-xp">
+              +100 XP
+            </span>
+
+          </div>
+
+
+
+          <div class="activity-row">
+
+            <div class="activity-icon">
+              🏆
+            </div>
+
+            <div class="activity-content">
+
+              <strong>
+                Nova conquista desbloqueada
+              </strong>
+
+              <small>
+                Primeiro simulado perfeito • ontem
+              </small>
+
+            </div>
+
+            <span class="activity-xp">
+              +250 XP
+            </span>
+
+          </div>
+
+
+        </div>
+
+      </article>
+
+
+
+      <!-- CALENDÁRIO -->
+
+      <article class="card calendar-card">
+
+        <div class="card-heading">
+
+          <div>
+
+            <span class="section-label">
+              CONSISTÊNCIA
+            </span>
+
+            <h2>
+              Dias estudados
+            </h2>
+
+          </div>
+
+          <span class="calendar-month">
+            Setembro
+          </span>
+
+        </div>
+
+
+        <div class="study-calendar">
+
+          <span class="calendar-day-label">D</span>
+          <span class="calendar-day-label">S</span>
+          <span class="calendar-day-label">T</span>
+          <span class="calendar-day-label">Q</span>
+          <span class="calendar-day-label">Q</span>
+          <span class="calendar-day-label">S</span>
+          <span class="calendar-day-label">S</span>
+
+
+          <span></span>
+          <span></span>
+          <span class="study-day low"></span>
+          <span class="study-day medium"></span>
+          <span class="study-day high"></span>
+          <span class="study-day medium"></span>
+          <span class="study-day high"></span>
+
+          <span class="study-day high"></span>
+          <span class="study-day medium"></span>
+          <span class="study-day low"></span>
+          <span class="study-day high"></span>
+          <span class="study-day high"></span>
+          <span class="study-day medium"></span>
+          <span class="study-day high"></span>
+
+          <span class="study-day medium"></span>
+          <span class="study-day high"></span>
+          <span class="study-day high"></span>
+          <span class="study-day low"></span>
+          <span class="study-day medium"></span>
+          <span class="study-day high"></span>
+          <span class="study-day high"></span>
+
+          <span class="study-day high"></span>
+          <span class="study-day high"></span>
+          <span class="study-day medium"></span>
+          <span class="study-day low"></span>
+          <span class="study-day high"></span>
+          <span class="study-day high"></span>
+          <span class="study-day medium"></span>
+
+        </div>
+
+
+        <div class="calendar-legend">
+
+          <span>
+            Menos
+          </span>
+
+          <i class="legend low"></i>
+          <i class="legend medium"></i>
+          <i class="legend high"></i>
+
+          <span>
+            Mais
+          </span>
+
+        </div>
+
+      </article>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONQUISTAS
+    ====================================================== -->
+
+    <section class="card achievements-card">
+
+      <div class="card-heading">
+
+        <div>
+
+          <span class="section-label">
+            GAMIFICAÇÃO
+          </span>
+
+          <h2>
+            Conquistas
+          </h2>
+
+        </div>
+
+        <a href="#" class="text-link">
+          Ver todas →
+        </a>
+
+      </div>
+
+
+      <div class="achievements-grid">
+
+
+        <div class="achievement unlocked">
+
+          <div>
+            🔥
+          </div>
+
+          <strong>
+            5 dias seguidos
+          </strong>
+
+          <small>
+            Sequência ativa
+          </small>
+
+        </div>
+
+
+
+        <div class="achievement unlocked">
+
+          <div>
+            🧠
+          </div>
+
+          <strong>
+            100 questões
+          </strong>
+
+          <small>
+            Primeiro marco
+          </small>
+
+        </div>
+
+
+
+        <div class="achievement unlocked">
+
+          <div>
+            🏆
+          </div>
+
+          <strong>
+            Primeiro simulado
+          </strong>
+
+          <small>
+            Concluído
+          </small>
+
+        </div>
+
+
+
+        <div class="achievement locked">
+
+          <div>
+            🚀
+          </div>
+
+          <strong>
+            30 dias seguidos
+          </strong>
+
+          <small>
+            25 dias restantes
+          </small>
+
+        </div>
+
+
+
+        <div class="achievement locked">
+
+          <div>
+            💎
+          </div>
+
+          <strong>
+            10.000 XP
+          </strong>
+
+          <small>
+            1.360 XP restantes
+          </small>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         RANKING
+    ====================================================== -->
+
+    <section class="card ranking-card">
+
+
+      <div class="card-heading">
+
+        <div>
+
+          <span class="section-label">
+            COMUNIDADE
+          </span>
+
+          <h2>
+            Ranking semanal
+          </h2>
+
+          <p class="card-description">
+            Compare seu progresso com outros estudantes.
+          </p>
+
+        </div>
+
+
+        <a
+          href="#"
+          class="text-link"
+        >
+          Abrir ranking →
+        </a>
+
+      </div>
+
+
+
+      <div class="ranking-list">
+
+
+        <div class="ranking-row">
+
+          <span class="ranking-position">
+            01
+          </span>
+
+          <span class="avatar">
+            G
+          </span>
+
+          <strong>
+            Gabriel
+          </strong>
+
+          <span>
+            980 XP
+          </span>
+
+        </div>
+
+
+
+        <div class="ranking-row">
+
+          <span class="ranking-position">
+            02
+          </span>
+
+          <span class="avatar">
+            S
+          </span>
+
+          <strong>
+            Sofia
+          </strong>
+
+          <span>
+            920 XP
+          </span>
+
+        </div>
+
+
+
+        <div class="ranking-row">
+
+          <span class="ranking-position">
+            03
+          </span>
+
+          <span class="avatar">
+            M
+          </span>
+
+          <strong>
+            Matheus
+          </strong>
+
+          <span>
+            890 XP
+          </span>
+
+        </div>
+
+
+
+        <div class="ranking-row current">
+
+          <span class="ranking-position">
+            12
+          </span>
+
+          <span class="avatar">
+            V
+          </span>
+
+          <strong>
+            Você
+          </strong>
+
+          <span>
+            540 XP
+          </span>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- =====================================================
+       CHAT IA
+  ====================================================== -->
+
+  <button
+    class="chat-btn"
+    id="openChat"
+    aria-label="Abrir assistente IA"
+  >
+    ✦
+  </button>
+
+
+
+  <div
+    class="chat-box"
+    id="chatBox"
+    hidden
+  >
+
+    <div class="chat-head">
+
+      <div>
+
+        <strong>
+          Assistente IA
+        </strong>
+
+        <small>
+          ● Online
+        </small>
+
+      </div>
+
+
+      <button
+        id="closeChat"
+        aria-label="Fechar chat"
+      >
+        ✕
+      </button>
+
+    </div>
+
+
+
+    <div
+      class="chat-body"
+      id="chatBody"
+    >
+
+      <div class="msg ai">
+        Olá! 👋 Posso ajudar você a entender
+        seu desempenho ou escolher o que estudar.
+      </div>
+
+    </div>
+
+
+
+    <div class="chat-suggestions">
+
+      <button>
+        O que devo estudar?
+      </button>
+
+      <button>
+        Como está meu desempenho?
+      </button>
+
+    </div>
+
+
+
+    <form
+      class="chat-input"
+      id="chatForm"
+    >
+
+      <input
+        id="chatInput"
+        type="text"
+        placeholder="Pergunte algo..."
+        autocomplete="off"
+      >
+
+      <button
+        type="submit"
+        aria-label="Enviar mensagem"
+      >
+        ↑
+      </button>
+
+    </form>
+
+  </div>
+
+
+
+  <!-- SCRIPTS -->
+
+  <script src="assets/js/header-footer.js"></script>
+
+  <script src="assets/js/auth.js"></script>
+
+  <script src="assets/js/home.js"></script>
+
+
+</body>
+
+</html>

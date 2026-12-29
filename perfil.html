@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seu perfil, evolução e metas de estudo no Aghamenon.">
+  <title>Meu Perfil | Aghamenon</title>
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/header-footer.css">
+  <link rel="stylesheet" href="assets/css/perfil.css">
+
+</head>
+
+<body>
+
+  <div class="toast-host" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="site-header"></div>
+
+  <main class="pf container" id="pfRoot">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="pf-hero pf-reveal" id="pfHero">
+
+      <div class="pf-cover">
+        <div class="pf-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+        <canvas id="pfParticles" aria-hidden="true"></canvas>
+        <span class="pf-greeting" id="pfGreeting"></span>
+      </div>
+
+      <div class="pf-hero__body">
+
+        <div class="pf-avatar" id="pfAvatar">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="pf-avatar__track" cx="60" cy="60" r="54"></circle>
+            <circle class="pf-avatar__ring" id="pfRing" cx="60" cy="60" r="54"></circle>
+          </svg>
+          <span class="pf-avatar__face" id="pfAvatarLetter">U</span>
+          <span id="pfFrame" aria-hidden="true"></span>
+          <span class="pf-avatar__lvl" id="pfAvatarLvl">5</span>
+        </div>
+
+        <div class="pf-id">
+          <div class="pf-id__name">
+            <h1 id="pfName">Usuário</h1>
+            <span class="pf-verified" title="Conta ativa">✓</span>
+            <span class="pf-chip" id="pfTitle">Avançado</span>
+          </div>
+          <p class="pf-id__user" id="pfUser">@usuario</p>
+          <p class="pf-id__bio" id="pfBio"></p>
+          <div class="pf-meta" id="pfMeta"></div>
+        </div>
+
+        <div class="pf-actions">
+          <button class="btn btn--primary" id="pfEdit" type="button">✏️ Editar perfil</button>
+          <button class="btn" id="pfFrames" type="button">🖼️ Molduras</button>
+          <button class="btn" id="pfSettingsBtn" type="button">⚙️ Configurações</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SUBNAV ===================== -->
+    <nav class="pf-subnav" id="pfSubnav" aria-label="Seções do perfil">
+      <a href="#visao" class="is-active">Visão geral</a>
+      <a href="#evolucao">Evolução</a>
+      <a href="#materias">Matérias</a>
+      <a href="#consistencia">Consistência</a>
+      <a href="#foco">Foco e metas</a>
+      <a href="#conquistas">Conquistas</a>
+      <a href="#plano">Plano</a>
+      <a href="#config">Conta</a>
+    </nav>
+
+    <!-- ===================== VISÃO GERAL ===================== -->
+    <section class="pf-sec" id="visao">
+      <div class="pf-stats" id="pfStats"></div>
+
+      <div class="pf-row pf-row--level">
+        <article class="pf-card pf-tilt pf-reveal" id="pfLevel"></article>
+        <article class="pf-card pf-tilt pf-reveal" id="pfCheckin"></article>
+      </div>
+    </section>
+
+    <!-- ===================== EVOLUÇÃO ===================== -->
+    <section class="pf-sec" id="evolucao">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">DESEMPENHO</span>
+          <h2>Sua evolução</h2>
+          <p>Passe o mouse (ou o dedo) sobre o gráfico para ver cada dia.</p>
+        </div>
+      </div>
+
+      <div class="pf-row pf-row--chart">
+        <article class="pf-card pf-reveal" id="pfChartCard"></article>
+        <article class="pf-card pf-reveal" id="pfRadarCard"></article>
+      </div>
+    </section>
+
+    <!-- ===================== MATÉRIAS ===================== -->
+    <section class="pf-sec" id="materias">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">DOMÍNIO</span>
+          <h2>Desempenho por matéria</h2>
+          <p>Descubra onde você está forte e o que precisa de reforço.</p>
+        </div>
+        <select class="pf-select" id="pfSort" aria-label="Ordenar matérias">
+          <option value="acc-desc">Maior acerto</option>
+          <option value="acc-asc">Menor acerto (precisa de reforço)</option>
+          <option value="q-desc">Mais questões</option>
+          <option value="delta-desc">Maior evolução</option>
+        </select>
+      </div>
+      <div class="pf-subjects" id="pfSubjects"></div>
+    </section>
+
+    <!-- ===================== CONSISTÊNCIA ===================== -->
+    <section class="pf-sec" id="consistencia">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">CONSISTÊNCIA</span>
+          <h2>Rotina e insights</h2>
+          <p>Constância é o que mais move o resultado. Veja seus dias e o que fazer agora.</p>
+        </div>
+      </div>
+      <div class="pf-row pf-row--heat">
+        <article class="pf-card pf-reveal" id="pfHeat"></article>
+        <article class="pf-card pf-reveal" id="pfInsights"></article>
+      </div>
+    </section>
+
+    <!-- ===================== FOCO E METAS ===================== -->
+    <section class="pf-sec" id="foco">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">PRODUTIVIDADE</span>
+          <h2>Foco e metas</h2>
+          <p>Cada sessão de foco concluída e cada meta batida rende XP.</p>
+        </div>
+      </div>
+      <div class="pf-row">
+        <article class="pf-card pf-tilt pf-reveal" id="pfPomo"></article>
+        <article class="pf-card pf-reveal" id="pfGoals"></article>
+      </div>
+    </section>
+
+    <!-- ===================== CONQUISTAS ===================== -->
+    <section class="pf-sec" id="conquistas">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">GAMIFICAÇÃO</span>
+          <h2>Conquistas e atividade</h2>
+        </div>
+      </div>
+      <div class="pf-row pf-row--ach">
+        <article class="pf-card pf-reveal" id="pfBadges"></article>
+        <article class="pf-card pf-reveal" id="pfActivity"></article>
+      </div>
+    </section>
+
+    <!-- ===================== PLANO ===================== -->
+    <section class="pf-sec" id="plano">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">ASSINATURA</span>
+          <h2>Seu plano</h2>
+          <p>Compare os planos e veja qual acompanha melhor sua jornada.</p>
+        </div>
+      </div>
+      <div class="pf-plans" id="pfPlans"></div>
+    </section>
+
+    <!-- ===================== CONTA ===================== -->
+    <section class="pf-sec" id="config">
+      <div class="pf-head pf-reveal">
+        <div>
+          <span class="pf-eyebrow">CONTA</span>
+          <h2>Preferências e dados</h2>
+        </div>
+      </div>
+      <div class="pf-row pf-row--cfg">
+        <article class="pf-card pf-reveal" id="pfSettings"></article>
+        <article class="pf-card pf-danger pf-reveal" id="pfDanger"></article>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <canvas id="pfConfetti" aria-hidden="true"></canvas>
+
+  <!-- ===================== DIALOGS ===================== -->
+
+  <dialog class="pf-dialog pf-dialog--lg" id="pfEditDlg" aria-labelledby="pfEditTitle">
+    <form class="pf-form" id="pfEditForm">
+      <button class="pf-x" type="button" data-close aria-label="Fechar">✕</button>
+      <h3 id="pfEditTitle">Personalizar perfil</h3>
+
+      <div class="pf-form__preview">
+        <div class="pf-prev" id="efPreview"></div>
+        <div class="pf-prev__side">
+          <div class="pf-tools" style="margin:0">
+            <button class="btn btn--primary" type="button" id="efPhotoBtn">📷 Escolher foto</button>
+            <button class="btn" type="button" id="efPhotoDel" hidden>Remover foto</button>
+          </div>
+          <input type="file" id="efPhoto" accept="image/*" hidden>
+          <p class="tiny muted" style="margin:8px 0 6px">PNG ou JPG, até 8 MB. A foto é recortada em círculo.</p>
+          <p class="pf-fstat" id="efFrameStatus"></p>
+          <div class="pf-swatches" id="efSwatches" role="radiogroup" aria-label="Cor do avatar (sem foto)"></div>
+        </div>
+      </div>
+
+      <div class="pf-two">
+        <div class="field">
+          <label for="efName">Nome</label>
+          <input id="efName" maxlength="40" required autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="efUser">Usuário (@)</label>
+          <input id="efUser" maxlength="24" autocomplete="off" placeholder="letras, números, ponto ou _">
+        </div>
+      </div>
+      <p class="tiny muted" id="efUserHint" style="margin:-4px 0 12px"></p>
+      <div class="field">
+        <label for="efGoal">Objetivo principal</label>
+        <select id="efGoal" class="pf-select pf-select--full">
+          <option>ENEM</option>
+          <option>Concurso</option>
+          <option>Escola</option>
+          <option>Faculdade</option>
+          <option>Reforço geral</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="efBio">Bio <span class="tiny muted" id="efBioCount"></span></label>
+        <textarea id="efBio" maxlength="120" rows="3"></textarea>
+      </div>
+
+      <section id="efFramesSec" class="pf-frames">
+        <div class="pf-frames__head">
+          <h4>Molduras</h4>
+          <span class="tiny muted" id="efFrameCount"></span>
+        </div>
+        <div class="pf-seg pf-seg--wrap" id="efCats" role="tablist"></div>
+        <div class="pf-ftgrid" id="efFrames"></div>
+        <details class="pf-demo">
+          <summary>🧪 Demonstração: simular plano e ranking</summary>
+          <p class="tiny muted">Só para testar as molduras bloqueadas. Com o backend, plano e posição virão da sua conta.</p>
+          <div class="pf-two">
+            <div class="field"><label for="efDemoPlan">Plano</label>
+              <select id="efDemoPlan" class="pf-select pf-select--full"><option value="">Real (da sua conta)</option><option value="free">Gratuito</option><option value="premium">Premium</option><option value="plus">Premium Plus</option></select></div>
+            <div class="field"><label for="efDemoRank">Posição na Temporada 1</label>
+              <select id="efDemoRank" class="pf-select pf-select--full"><option value="1">1º lugar</option><option value="2">2º lugar</option><option value="3">3º lugar</option><option value="7">7º lugar (Top 4–10)</option><option value="14">14º lugar (11+)</option></select></div>
+          </div>
+        </details>
+      </section>
+
+      <div class="pf-form__actions">
+        <button class="btn" type="button" data-close>Cancelar</button>
+        <button class="btn btn--primary" type="submit">Salvar alterações</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="pf-dialog pf-dialog--sm" id="pfBadgeDlg" aria-label="Detalhes da conquista">
+    <div class="pf-form" id="pfBadgeBody"></div>
+  </dialog>
+
+  <dialog class="pf-dialog pf-dialog--sm" id="pfDeleteDlg" aria-labelledby="pfDelTitle">
+    <form class="pf-form" id="pfDeleteForm">
+      <button class="pf-x" type="button" data-close aria-label="Fechar">✕</button>
+      <h3 id="pfDelTitle">Excluir conta</h3>
+      <p class="muted">Isso remove seu cadastro, progresso e preferências deste navegador. Não dá para desfazer.</p>
+      <div class="field">
+        <label for="delConfirm">Digite <b>EXCLUIR</b> para confirmar</label>
+        <input id="delConfirm" autocomplete="off">
+      </div>
+      <div class="pf-form__actions">
+        <button class="btn" type="button" data-close>Cancelar</button>
+        <button class="btn pf-btn-danger" id="delGo" type="submit" disabled>Excluir definitivamente</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="assets/js/header-footer.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/perfil.js"></script>
+</body>
+
+</html>
